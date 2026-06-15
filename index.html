@@ -1,0 +1,477 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ariel Tello | Physicist &amp; Mechanical Engineer</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Source+Sans+3:ital,wght@0,200..900;1,200..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#bbe9ff",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#845114",
+                    "on-background": "#1b1c1c",
+                    "on-primary-fixed-variant": "#004d63",
+                    "tertiary-fixed": "#ffdcbe",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#056782",
+                    "primary-fixed-dim": "#88d0ef",
+                    "surface": "#fcf9f8",
+                    "on-primary-fixed": "#001f29",
+                    "on-surface": "#1b1c1c",
+                    "secondary-container": "#92d4fe",
+                    "secondary-fixed-dim": "#8ccef8",
+                    "tertiary-fixed-dim": "#fdb973",
+                    "primary-container": "#006580",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#ffcc9d",
+                    "on-secondary-fixed": "#001e2d",
+                    "background": "#fcf9f8",
+                    "on-primary-container": "#98e0ff",
+                    "surface-container": "#f0eded",
+                    "surface-border": "#E5E7EB",
+                    "inverse-primary": "#88d0ef",
+                    "tertiary": "#673b00",
+                    "inverse-on-surface": "#f3f0ef",
+                    "background-alt": "#F9FAFB",
+                    "secondary": "#13658a",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-surface-variant": "#3f484c",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-fixed-variant": "#004c6a",
+                    "on-tertiary-fixed": "#2c1600",
+                    "surface-bright": "#fcf9f8",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#c5e7ff",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#303030",
+                    "primary": "#004c61",
+                    "on-tertiary-fixed-variant": "#693c00",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary-container": "#005c80",
+                    "outline": "#6f787d",
+                    "surface-variant": "#e5e2e1",
+                    "outline-variant": "#bfc8cd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1120px",
+                    "stack-sm": "8px",
+                    "section-gap": "120px",
+                    "margin-x": "24px",
+                    "stack-lg": "32px",
+                    "gutter": "32px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Source Sans 3"],
+                    "label-sm": ["Source Sans 3"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"],
+                    "label-md": ["Source Sans 3"],
+                    "body-md": ["Source Sans 3"],
+                    "headline-sm": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrolling-bg {
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Expandable Section CSS Grid Transitions */
+        .expandable-wrapper {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.5s ease-in-out;
+        }
+
+        .expandable-wrapper.is-expanded {
+            grid-template-rows: 1fr;
+        }
+
+        .expandable-content {
+            overflow: hidden;
+        }
+
+        /* Fade-in and Slide-up for content inside expandable area */
+        .expandable-inner {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.4s ease-in-out 0.1s, transform 0.4s ease-in-out 0.1s;
+        }
+
+        .expandable-wrapper.is-expanded .expandable-inner {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Arrow rotation */
+        .expand-icon {
+            transition: transform 0.4s ease-in-out;
+        }
+        
+        .is-expanded-trigger .expand-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-surface/90 backdrop-blur-md border-b border-surface-border">
+<div class="flex justify-between items-center w-full px-margin-x h-16 max-w-container-max mx-auto">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Ariel Tello Fallau</span>
+<div class="flex items-center gap-2 ml-auto mr-8"><a aria-label="LinkedIn" class="text-primary hover:text-secondary transition-colors p-1 flex items-center" href="https://www.linkedin.com/in/ariel-tello-fallau/" target="_blank"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg></a><a aria-label="GitHub" class="text-primary hover:text-secondary transition-colors p-1 flex items-center" href="https://github.com/ArielTelloFallau" target="_blank"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></a><a aria-label="Email" class="text-primary hover:text-secondary transition-colors p-1 flex items-center" href="mailto:atellofallau@gmail.com"><span class="material-symbols-outlined text-[20px]">mail</span></a></div><button class="text-primary p-2" onclick="toggleDrawer()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Navigation Drawer -->
+<nav class="fixed inset-y-0 left-0 z-50 flex flex-col p-stack-md bg-surface border-r border-surface-border w-80 transform -translate-x-full transition-transform duration-300 ease-in-out" id="drawer">
+<div class="flex justify-between items-center mb-8">
+<span class="font-headline-sm text-headline-sm text-on-surface">Ariel Tello Fallau</span>
+<button class="text-on-surface-variant" onclick="toggleDrawer()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="space-y-4"><a class="block p-4 bg-secondary-container text-on-secondary-container rounded-lg font-body-md" href="#about" onclick="toggleDrawer()">About</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#education" onclick="toggleDrawer()">Education</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#projects" onclick="toggleDrawer()">Key Projects</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#experience" onclick="toggleDrawer()">Professional Experience</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#presentations" onclick="toggleDrawer()">Presentations</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#technical" onclick="toggleDrawer()">Technical Skills</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#honors" onclick="toggleDrawer()">Honors &amp; Awards</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#volunteering" onclick="toggleDrawer()">Volunteering &amp; Mentorship</a><a class="block p-4 text-on-surface-variant hover:bg-surface-container-high transition-all font-body-md" href="#publications" onclick="toggleDrawer()">Publications</a></div>
+</nav>
+<div class="fixed inset-0 bg-black/20 z-45 hidden" id="overlay" onclick="toggleDrawer()"></div>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative h-[85vh] flex flex-col items-center justify-center text-center px-margin-x bg-surface scrolling-bg transition-all duration-1000 opacity-100 translate-y-0" id="about" style="background-image: linear-gradient(rgba(252, 249, 248, 0.8), rgba(252, 249, 248, 0.8)), url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA5vRia_vyQl_h_KEtWfKGD-LgBpl-vz7q8etOt0Bj2V9jNqHSnEJwWab4zg53ldt5U8gBReRBXCc7zXiGz3vTWJJKtobcYVqx9f25Rao3CfmyBH4PZuV_kSz77RKTKTES3QgXXxgwp9S4wqOewPJz2Rmddpd348o_4yaN836RTJP5DW8PU8-YWT4eilFySqYr1T_n0h_ZcEYWqTimbZul-Q9_y1arYqCIlq1_Mb9KEmnijq-cfUCDC8tqLpxZipdjEsal98SnQCVQ&quot;);">
+<div class="max-w-3xl animate-fade-in">
+<h1 class="font-display-lg text-display-lg mb-4 text-on-surface">Ariel Tello Fallau</h1>
+<p class="font-headline-sm text-headline-sm text-secondary mb-8">Research Engineer | Data Scientist | Software Developer</p>
+<div class="w-16 h-px bg-primary mx-auto mb-8"></div>
+<p class="font-body-lg text-body-lg max-w-xl mx-auto italic text-on-surface-variant">Dedicated to the design of efficient algorithms, scientific computing, and advanced computational workflows for data-intensive applications.</p>
+</div>
+<div class="absolute bottom-10 animate-bounce">
+<span class="material-symbols-outlined text-outline" data-icon="expand_more">expand_more</span>
+</div>
+</section>
+<!-- Profile Section (The Academic Headshot) -->
+<section class="max-w-container-max mx-auto px-margin-x py-stack-lg border-b border-surface-border transition-all duration-1000 opacity-100 translate-y-0">
+<div class="flex flex-col items-center">
+<div class="w-full max-w-lg mb-stack-lg overflow-hidden rounded-lg">
+<img alt="Ariel Tello Professional Portrait" class="w-full hover:grayscale-0 transition-all duration-700 object-cover aspect-[4/5]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiU_PF2zEWR-mafW5i21G-lhPLLcTre_q0Cb5ErDQ2lq1zWjy4tVvgCDUPKxcV5KRDrP7qIjf_ikcplTGxEfUlE4KkhUKV37595oGVBrIReURtWfQYc3pNy89G2Eu0hjr3O2m94gMP-xOHeqj7UHrzwnYOWZd4jC198zY3vnHPbYWJXpR2Zl6sNB_KsBuhJttAtIPF_M7XIcecz8DoIa3Vaw1ZkkSon4xjSje2x6YshdotUmxbYYqSEbXc3XmPA3N_9gkP_o5eryM">
+</div>
+<div class="text-center max-w-2xl">
+<p class="font-body-md text-body-md mb-stack-md text-on-surface-variant leading-relaxed">My work combines software development, scientific computing, and data analysis to solve complex problems using simulations and real world datasets. My experience spans mining optimization, satellite data analysis, and planetary exploration, with research contributions to projects involving <strong class="">NASA</strong> and the <strong class="">European Space Agency</strong>.</p>
+</div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-x transition-all duration-1000 opacity-100 translate-y-0" id="education">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Education</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="p-stack-md border border-surface-border bg-white transition-all hover:border-primary"><span class="font-label-md text-label-md text-secondary block mb-1">Aug. 2024 — Dec. 2026</span><h3 class="font-headline-sm text-headline-sm mb-2">M.S. in Earth and Atmospheric Sciences</h3><p class="font-body-md text-body-md text-on-surface-variant">Georgia Institute of Technology</p><p class="font-label-sm text-label-sm text-outline mt-2 uppercase tracking-widest">Atlanta, USA</p></div>
+<div class="p-stack-md border border-surface-border bg-white transition-all hover:border-primary"><span class="font-label-md text-label-md text-secondary block mb-1">Mar. 2021 — Dec. 2023</span><h3 class="font-headline-sm text-headline-sm mb-2">M.S. in Mechanical Engineering</h3><p class="font-body-md text-body-md text-on-surface-variant">University of Chile</p><p class="font-label-sm text-label-sm text-outline mt-2 uppercase tracking-widest">Santiago, Chile</p></div>
+<div class="p-stack-md border border-surface-border bg-white transition-all hover:border-primary"><span class="font-label-md text-label-md text-secondary block mb-1">Jun. 2019 — Jul. 2019</span><h3 class="font-headline-sm text-headline-sm mb-2">International Summer School</h3><p class="font-body-md text-body-md text-on-surface-variant">Beihang University</p><p class="font-label-sm text-label-sm text-outline mt-2 uppercase tracking-widest">Beijing, China</p></div>
+<div class="p-stack-md border border-surface-border bg-white transition-all hover:border-primary"><span class="font-label-md text-label-md text-secondary block mb-1">Mar. 2017 — Dec. 2020</span><h3 class="font-headline-sm text-headline-sm mb-2">B.S. in Mechanical Engineering &amp; Physics</h3><p class="font-body-md text-body-md text-on-surface-variant">University of Chile</p><p class="font-label-sm text-label-sm text-outline mt-2 uppercase tracking-widest">Santiago, Chile</p></div>
+</div>
+</section>
+<!-- Key Projects Section -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-x transition-all duration-1000 opacity-100 translate-y-0" id="projects">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Key Projects</h2>
+<div class="space-y-stack-lg">
+<div class="flex flex-col md:flex-row gap-gutter group items-start"><div class="w-full md:w-1/2 overflow-hidden border border-surface-border self-start">
+<img alt="NASA Europa Clipper" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsl_d7QHGGTt1Ar4qizs8p3O5U18m6IIH1jfqJNoJI4xn6jLyVXYcAqs-9v3Dxq3yJ8V-krhKWVp5xUMIsmz9gBgEbnF-Ljl96ScXGY6c3zMbtqp3V3d7PbWHzXRZ-tzmJDXTr_9zB-fy3I9X3a5zs84uHPoxQd4JNVnz96aWBv_9SrgkuyLRZqmnBVY6L5jlXU72-mqYJa3YCsLDlGQ0XwLiZ-I87yj_fnETafMLuE5vzAQK36c8Yf70ZsNVP-XH3XsyP4gLG9kI">
+</div>
+<div class="w-full md:w-1/2"><h3 class="font-headline-sm text-headline-sm mb-stack-sm">NASA Europa Clipper | Trajectory Optimization</h3><p class="font-body-md text-body-md text-on-surface-variant mb-4 italic">Lead Modeler (Georgia Tech) • Orbit Analysis</p><p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">Modeling the influence of plasma effects on the induction signal of Europa's subsurface ocean, using NASA's Aitken supercomputer. Identifying regions of opportunity for measurement by the Europa Clipper mission.
+</p><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">Trajectory Optimization</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">High Performance Computing</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">Simulations</span><div class="mt-4"><button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)"><span class="toggle-text">See More</span><span class="material-symbols-outlined text-body-md expand-icon">expand_more</span></button><div class="expandable-wrapper mt-2"><div class="expandable-content"><div class="expandable-inner space-y-4 pt-2"><ul class="list-none space-y-2 font-body-md text-on-surface-variant mb-4"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Europa's Magnetic Signatures in the Absence of Plasma Interactions</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Europa Under the Influence of Plasma Effects</li><li class="flex gap-2"><span class="text-primary font-bold">3)</span> Optimal Spacecraft Trajectory Regions Identified</li><li class="flex gap-2"><span class="text-primary font-bold">4)</span> Europa's Icy Shell and Surface Features</li></ul><div class="grid grid-cols-2 gap-4"><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="Europa Magnetic Field Simulation 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://raw.githubusercontent.com/ArielTelloFallau/PhotosforWebpage/main/sas1.png"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="Europa Magnetic Field Simulation 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://raw.githubusercontent.com/ArielTelloFallau/PhotosforWebpage/main/sas2.png"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="3D Plasma Interaction Model" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDy2oNC2qu8ey0ZByQb-lXuLCX-7JrNglj_tE6RWsCtEq9GfxJQZpbyl3O4oBBZSk7LWONcwuaPPlbFhPoqMPb9PT48GZzy_I9SHuDAQ7XlL81B2qYF7EYpXzWRhJ5aa6-9U_EUST1b4OpMm-ageWAO3n2NJvUTi9VcFWOp3oA8iRevr-tTjWN6HJEjpSU4vNQ7hLEVPn7lbruT15f2SKQEihib6AILwfILmo8o5iRH0jnU2VSmueJsghXhHLual7ASa4IHeOtAhk"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="Europa Surface Detail" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArGSMvtQlWC3yXtu6PVpU8PmiMo28SCTJmq4lP6GS76eBvWI-IYoHsMBEB0OLpEaFZmu0xKBueVji2rZdeXo1eFQRBuobwiAQA-1gllZ7pGDRBBI1EGHjVb7FWrA-1Ez-b_cgl8PXks_jr73C_ZqzCpJiuz-__TrLjjsuN1xRaVObg_k4RHxny798zp-zYEMmMkU2rAnV7DniN1e00RAHlFTrqVJB1fUjb8ZMCe7OOoGQljL07mKM_dN1ETG0Uei1n0_GV2vEfk4M"></div></div></div></div></div></div></div></div>
+<div class="flex flex-col md:flex-row-reverse gap-gutter group items-start">
+<div class="w-full md:w-1/2 overflow-hidden border border-surface-border">
+<img alt="ESA Rosetta Mission" class="w-full h-64 object-contain p-4 bg-surface-container-highest group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeYXvEcjtGVosv4dWej3af_Wc6wQtMF1iN-LbLPSR1PtIt0KYJyVD-RF04bqrDOnnqjsOAFl5kCBrYfw6VfJAcgqkbTcHQjlr0P_UpyJQLN7i7xZ2PMh2pgso2Cdg2BybLjYZDQE0M_5Y6gVTIsxvnyh1HsEO7bUS_ssD2xHVDpwF4IfsUK2iM7SE-0v45BWQSpHgxzxfGG3ruVTM27EvBjqcZi6iB6exS74xzRAwtOgRLBd1Cy2Ak4dGWUH74Q2CGr3b2OuxuXNU">
+</div>
+<div class="w-full md:w-1/2"><h3 class="font-headline-sm text-headline-sm mb-stack-sm">ESA Rosetta Mission | Signal Processing</h3><p class="font-body-md text-body-md text-on-surface-variant mb-4 italic">Intern (ESA) • Data Analysis</p><p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">Telemetry data processing of the complete ESA Rosetta mission to identify mirror mode wave signatures across a large-scale dataset. The detection of these waves contributed to the characterization of the plasma environment surrounding Comet 67P/Churyumov–Gerasimenko.</p><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">Data Analysis</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">Statistics</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm mr-2">Parallelized Computing</span><div class="mt-4"><button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)"><span class="toggle-text">See More</span><span class="material-symbols-outlined text-body-md expand-icon">expand_more</span></button><div class="expandable-wrapper mt-2"><div class="expandable-content"><div class="expandable-inner space-y-4 pt-2"><ul class="list-none space-y-2 font-body-md text-on-surface-variant mb-4"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Representative Mirror Mode Wave Signature</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Wave Occurrence Rate as a Function of Magnetic Field Strength <br class=""> and Cometary Outgassing Activity</li><li class="flex gap-2"><span class="text-primary font-bold">3)</span> Plasma Density Data Coverage Throughout the Mission</li></ul><div class="grid grid-cols-2 gap-4"><div class="col-span-2 overflow-hidden rounded-sm border border-surface-border bg-surface-container-low mb-4"><img alt="ESA Rosetta Scientific Plot" class="w-full h-auto hover:scale-105 transition-transform duration-500 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAv5o5uvlou_KYr2MZvtwsLEfmHWbLHIBUop7vBpFj1QI8SydL-x2JBkm358pxLVvFE2OYZIIqOYeLzcHnE6nHrZrJrc_NJclEuQLpLBuUo7TEBE_qMxjan_IqXHFKmF6_FqjO-gTGlplp6J8HZ6cuWPtZ3TrT5JbMwJiL47bfaoQYLjIOi3Fz5YhpqU4qQdTY1Q9paQfvoGSTAcnbHR5fPmU5W0FmNx6Mme_CFLwt_fCa5Pwm659pBF9VXz8etEOeVWOUNYl0zhg"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low bg-white"><img alt="ESA Rosetta Magnetic Field Plot (lel1)" class="w-full h-full object-contain p-2 hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvJ9EfS-Kbray6MPTbsw-6mWqztUvtdyY9ZmVM6aqlq9iXzxsAPSXeJFtx6nby70SGct4o3c2qgcg1Hrt1-FMWjq7Jgzmn6OTbLuDDT7WX0uYLY9bbgOBjqMw0In9LP16kqccIUWnmUnhcXSsqZE36Wzuggtl_culucMPpiyizrxgTmyb1mywmKrq8rFmzL7LCjOfvtreykaRQjI14kOM2oz3zQJ8aSo3jPj-hziIi5fU0u_uwQFdrSL7YNdci1_ZUEGESdxWojNc"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low bg-white"><img alt="ESA Rosetta Plasma Density Plot (lel2)" class="w-full h-full object-contain p-2 hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGPMMRzGxEwtTEDssmt5osjRBtg7S2OWptpWJ6k8LqMnxpWLVO3PSLTXCpyiNu3l0DXyrdczIZ4dcShPoBEoC_FhUQPrfEJXSCamYMiSujHWoK3Dny6ZY0jYR0nMYIDVhLI9c6qcSOd00-TQHdFlIElTI2CWCqk3bRFrl5DSETHnD68Llv06SMySMAKE_ACYDUtMKKsVM4rpjoIn4Ec7SJy-Up_JcidtA2mYOVmNWiQJnMtwZKQuKp7rYSmERl5hFsV9FNJDjirGM"></div></div></div></div></div></div></div>
+</div><div class="flex flex-col md:flex-row gap-gutter group items-start"><div class="w-full md:w-1/2 overflow-hidden border border-surface-border self-start"><img alt="NOAA Logo" class="w-full h-64 object-contain p-4 bg-white group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqtGbYi72pH1NIO4g3x2BIrfaWw0BT4UIJ7CJi9AXxfhUJr2v8qZOh8jnKR_6ewd5kQWkLhVl4BxR0OaghHgNS_NvGECiQ8aX8-qrvVlGd4uswAYZ6tIOqtzFrmOJJHUA0uJzr5PqGNkabg5CFYK9RX5rerp2Ng2mn7WzbEDSVQx2qVDO9fFByhtipcNmEhUpj9BGq_z8NlxgeTIJ9i8KH2xfuCV5aMzwi0tENp7TiV0BmGan_Cqleqew3z0UhQtez2FVuysqrEh4"></div><div class="w-full md:w-1/2"><h3 class="font-headline-sm text-headline-sm mb-stack-sm">Detectability of Cloud Dissipation Patterns</h3><p class="font-body-md text-body-md text-on-surface-variant mb-4 italic">Research Engineer (University of Chile) • Satellite Imagery Analysis</p><p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">Automated detection of cloud dissipation patterns through the analysis of high-volume NASA Earth satellite imagery and NOAA atmospheric wind profile datasets.</p><div class="flex flex-wrap gap-2 mb-4"><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm">Satellite Imagery</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm">Atmospheric Physics</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm">Python</span><span class="inline-block bg-surface-container-low border border-surface-border px-3 py-1 text-label-sm font-label-sm rounded-sm">Data Analysis</span></div><div class="mt-4"><button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)"><span class="toggle-text">See More</span><span class="material-symbols-outlined text-body-md expand-icon">expand_more</span></button><div class="expandable-wrapper mt-2"><div class="expandable-content"><div class="expandable-inner space-y-4 pt-2"><ul class="list-none space-y-2 font-body-md text-on-surface-variant mb-4"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Visualization of Cloud Dissipation Patterns in Satellite Imagery</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Analysis of Geostationary Satellite Observations</li><li class="flex gap-2"><span class="text-primary font-bold">3)</span> Distribution of Wind Shear Stress with Altitude and Diurnal Variation</li></ul><div class="w-full overflow-hidden rounded-sm border border-surface-border bg-surface-container-low mb-4"><img alt="COD Measurements Plot" class="w-full h-auto object-contain hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6ecf9TaHZ3D2Tz1ON88cBQriu3UcAPOOLzRFcX0rXoNANztiXZ8EiYSpPHIyu5fjAKgArucCdOMcDbmoEdA5lpctxqGrc77_FFAy9B3yZ_Qox0my61w-HaEbz1Z2BQrdfwVJ-TtPrv6Q93m7wNyP5q3sm0tA_x6itPVS5vsSMg7geF5lSob-OVyNZ0HYwCUh1nwN1W3ooLpcVDIOcAjyJcv2kma3r1jVNL7qyz105CMgAyGgebc6Ea4KoTmdsfrC-XRrsxpKQ49Q"></div><div class="grid grid-cols-2 gap-4"><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="Earth Visualization" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4UaarqGwBNPGo-XoqV6tqJLVuLUTGW61PxFCUH1QJpv9B_VRERjh_CyBgGfDZVn_YDEJCPV_P5GpVE9zWeOApmdQfCey8QAXR0RYK_jt222mTG0uVbqBxe1qOq79KoJKZ1t9tLp3elCuO1NM1ic7fzPhNYzBm9wIM9N_NARwdRc2h_Wg7_H1jFUB37ljPqZAzyoldRPGEwslhyoB6vaHtvsPYEIdlaWwRRokclYykMJvH6apXY7zLf691P17wkMVSKNmBaxitkUk"></div><div class="aspect-square overflow-hidden rounded-sm border border-surface-border bg-surface-container-low"><img alt="Scientific Data Visualization" class="w-full h-full object-contain bg-white hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmcF-39BobBB5rsqWdxRSJMb0b3f5TZUEYkVj0zJaC1e2qQ6TMLDm-YOcPd5Y9PwWeiTTxl1EE9tPcmxqM_zPpsYMdzidlOJKU0bSGJoTebdDDAdI-7sagLmlVKgwMFU9AEAMDkHxWNKiMR2WOSVrCqaphAQQ5L2aKMjus253xsINkdMj_JwkyizOnI2nv-kSo3UGFvz1AXe5QREJRUVhVte8olqyh2SXDgeCAXOGSz1ySMA1b-8Pb5zOdosvB1nR3L8xUpK0ATcU"></div></div></div></div></div></div></div></div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-section-gap bg-background-alt border-y border-surface-border transition-all duration-1000 opacity-100 translate-y-0" id="experience">
+<div class="max-w-container-max mx-auto px-margin-x">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Professional Experience</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 p-stack-lg border border-surface-border bg-white hover:shadow-sm transition-all"><div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm">Graduate Research Assistant</h3>
+<p class="font-body-md text-body-md text-secondary">Georgia Tech (NASA Funded)</p><p class="font-label-sm text-label-sm text-outline mt-1 uppercase tracking-widest">Atlanta, GA, United States (1yr 11 mos)</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+Conducting large-scale plasma simulations for the <strong class="">NASA Europa Clipper mission</strong>. Investigating Jovian magnetospheric interactions and characterizing the radiation environment of icy moons using high-performance computing clusters.
+</p>
+<div class="mt-4">
+<button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)">
+<span class="toggle-text">See More</span>
+<span class="material-symbols-outlined text-body-md expand-icon">expand_more</span>
+</button>
+<div class="expandable-wrapper mt-2">
+<div class="expandable-content">
+<div class="expandable-inner space-y-2 pt-2">
+<ul class="list-none space-y-2 font-body-md text-on-surface-variant"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Develop high-performance algorithms in C++ to isolate magnetic signatures from complex plasma environments, enabling more accurate satellite trajectory planning for NASA’s Europa Clipper mission</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Execute large-scale hybrid plasma simulations on NASA’s High-End Computing (HEC) parallelized clusters, achieving a 250x reduction in computation time</li><li class="flex gap-2"><span class="text-primary font-bold">3)</span> Analyze NASA’s Galileo mission datasets with Python to refine model parameters, resulting in validated predictive algorithms that improve simulation accuracy</li><li class="flex gap-2"><span class="text-primary font-bold">4)</span> Presented a poster on moon-plasma interaction at the 2025 American Geophysical Union (AGU) Annual Meeting in New Orleans, receiving positive feedback from peers and increasing visibility of the research</li></ul>
+</div>
+</div>
+</div>
+</div></div>
+<div class="md:col-span-4 p-stack-lg border border-surface-border bg-white hover:shadow-sm transition-all"><div class="flex justify-between items-start mb-4"><div><h3 class="font-headline-sm text-headline-sm">Engineering Intern</h3><p class="font-body-md text-body-md text-secondary">European Space Agency (ESA)</p><p class="font-label-sm text-label-sm text-outline mt-1 uppercase tracking-widest">Bern, Switzerland (3 mos)</p></div></div><p class="font-body-md text-body-md text-on-surface-variant mb-4">Analyzed spacecraft observations from <strong class="">ESA's Rosetta mission</strong>, focusing on the interaction between solar wind and comet 67P.</p>
+<div class="mt-4">
+<button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)">
+<span class="toggle-text">See More</span>
+<span class="material-symbols-outlined text-body-md expand-icon">expand_more</span>
+</button>
+<div class="expandable-wrapper mt-2">
+<div class="expandable-content">
+<div class="expandable-inner space-y-2 pt-2">
+<ul class="list-none space-y-2 font-body-md text-on-surface-variant"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Developed a parallelized signal detection algorithm with Python to identify mirror-mode waves in high cadence magnetic field telemetry from the ESA Rosetta mission, enabling automated analysis of the dataset</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Engineered and validated a robust detection pipeline that identified 565 unique wave events, resulting in a first-author scientific publication in Annales Geophysicae</li><li class="flex gap-2"><span class="text-primary font-bold">3)</span> Selected as an Oral Presenter at the International Space Science Institute (ISSI) to deliver research findings</li></ul>
+</div>
+</div>
+</div>
+</div></div>
+<div class="md:col-span-6 p-stack-lg border border-surface-border bg-white hover:shadow-sm transition-all"><div class="flex justify-between items-start mb-4"><div><h3 class="font-headline-sm text-headline-sm">Research Engineer</h3><p class="font-body-md text-body-md text-secondary">University of Chile</p><p class="font-label-sm text-label-sm text-outline mt-1 uppercase tracking-widest">Santiago, Chile (1 yr 1 mo)</p></div></div><p class="font-body-md text-body-md text-on-surface-variant mb-4">Developed Python tools for automated analysis of NASA satellite imagery and atmospheric datasets, supporting cloud dissipation pattern detection and statistical characterization of wind velocity and shear stress profiles.</p>
+<div class="mt-4">
+<button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)">
+<span class="toggle-text">See More</span>
+<span class="material-symbols-outlined text-body-md expand-icon">expand_more</span>
+</button>
+<div class="expandable-wrapper mt-2">
+<div class="expandable-content">
+<div class="expandable-inner space-y-2 pt-2">
+<ul class="list-none space-y-2 font-body-md text-on-surface-variant"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Developed an automated detection algorithm with Python for cloud-dissipation patterns, processing high volume NASA-Earth satellite imagery and NOAA wind profile datasets, to enable a transition from manual inspection to near real-time detection for the U-INICIA research project</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Conducted a statistical study of wind velocity and shear stress profiles using in-situ measurements from Point Sur, CA, to establish optimal wind turbine altitudes</li></ul>
+</div>
+</div>
+</div>
+</div></div><div class="md:col-span-6 p-stack-lg border border-surface-border bg-white hover:shadow-sm transition-all"><div class="flex justify-between items-start mb-4"><div><h3 class="font-headline-sm text-headline-sm">Engineering Trainee</h3><p class="font-body-md text-body-md text-secondary">The Factory Project S.A.</p><p class="font-label-sm text-label-sm text-outline mt-1 uppercase tracking-widest">Santiago, Chile (3 mos)</p></div></div><p class="font-body-md text-body-md text-on-surface-variant mb-4">Developed algorithms for pollutant reduction products and engineered automated industrial water filling workflows.</p><div class="mt-4"><button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)"><span class="toggle-text">See More</span><span class="material-symbols-outlined text-body-md expand-icon">expand_more</span></button><div class="expandable-wrapper mt-2"><div class="expandable-content"><div class="expandable-inner space-y-2 pt-2"><ul class="list-none space-y-2 font-body-md text-on-surface-variant"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Developed an algorithm to quantify the effectiveness of pollutant reduction products by correlating multi-sensor particle data, providing technical validation for large scale deployment</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Engineered an automated industrial water filling workflow for mining trucks using ultrasonic flow-meters, significantly reducing resource waste and enhancing operational efficiency for large scale logistics</li></ul></div></div></div></div></div>
+<div class="md:col-span-6 p-stack-lg border border-surface-border bg-white hover:shadow-sm transition-all"><div class="flex justify-between items-start mb-4"><div><h3 class="font-headline-sm text-headline-sm">Engineering Intern</h3><p class="font-body-md text-body-md text-secondary">Space and Planetary Exploration Laboratory</p><p class="font-label-sm text-label-sm text-outline mt-1 uppercase tracking-widest">Santiago, Chile (2 mos)</p></div></div><p class="font-body-md text-body-md text-on-surface-variant mb-4">Designed a precision thrust-measurement system for CubeSat plasma propulsion research and presented results at a national physics conference, receiving a national recognition.</p>
+<div class="mt-4">
+<button class="list-none cursor-pointer inline-flex items-center gap-2 text-primary font-label-md hover:text-secondary transition-colors font-bold" onclick="toggleExpand(this)">
+<span class="toggle-text">See More</span>
+<span class="material-symbols-outlined text-body-md expand-icon">expand_more</span>
+</button>
+<div class="expandable-wrapper mt-2">
+<div class="expandable-content">
+<div class="expandable-inner space-y-2 pt-2">
+<ul class="list-none space-y-2 font-body-md text-on-surface-variant"><li class="flex gap-2"><span class="text-primary font-bold">1)</span> Developed a theoretical design of a torsional pendulum optimized for nanonewton-scale thrust measurements of plasma focus thrusters, intended for CubeSat satellites orbital maneuvering</li><li class="flex gap-2"><span class="text-primary font-bold">2)</span> Awarded "Best Poster" at the XXII Chilean Symposium of Physics for the presentation of the optimized torsional pendulum design and its applications in space propulsion</li></ul>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</section><section class="py-section-gap max-w-container-max mx-auto px-margin-x transition-all duration-1000 opacity-100 translate-y-0" id="presentations"><h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Presentations</h2><div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg"><div class="flex flex-col border border-surface-border bg-white hover:shadow-sm transition-all"><div class="aspect-video overflow-hidden bg-surface-container-low"><img alt="AGU Annual Meeting" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw1mr7WKN8ix5_bnJHOcsTNhhu-mqoyXTY3U534VeVT45GiSArLk6e9ZE1h4eBYK9FUP9sg2D5SY3TdknhiJnXM0Rw3h3JuN4BRlz_w4e1DDTtlin8ESpGy8ZUanxbLcmf_tcCBHSB5FF6xlAZO-VctvikjRqrPSXM6NgsBzxwbns0qrihHDAgAoiTV5q1tGdgXWM_RsFAi0_NPQOqwAvEvJEWKi7MBP9bmyIU9PIGTf5Q8XhGtLA4ohO-FEHNYNEW5uwiWXQhgfs" style="object-position: center top;"></div><div class="p-6 flex-1 flex flex-col"><div class="mb-4"><h3 class="font-headline-sm text-headline-sm text-on-surface">AGU Annual Meeting</h3><p class="font-label-sm text-label-sm text-outline uppercase tracking-widest mt-1">New Orleans, USA (2025)</p></div><p class="font-body-md text-body-md text-on-surface-variant">Presented a first-authored research at the 2025 AGU Annual Meeting, engaging with international experts at the world's largest space science conference (25,000+ attendees).</p></div></div><div class="flex flex-col border border-surface-border bg-white hover:shadow-sm transition-all"><div class="aspect-video overflow-hidden bg-surface-container-low"><img alt="ISSI Talk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1ONL6JThbKgXaKGzwRw6q09MQhxp9HHZjP03mXkkqzGw0MbM4xTWjoxfc0iFWyCI8NVAKFbTCcVkV17MveF71jdLwiPF6RLLawBb3TSA_5iEmR_vVgUTR_XFp_E7Jl_PSKd3_IlILWltekvDQvb8X4Re72UsrqK9J2w5O4XN-5-Gm_q2fwosf6lwd0f56vwyJFyYJdx44_jNaSq-08L4YaFczBZhjxI-OuXiYduMRK3yzFFFWBjEgG-v0uJwSiQnXBo08sZWhid4"></div><div class="p-6 flex-1 flex flex-col"><div class="mb-4"><h3 class="font-headline-sm text-headline-sm text-on-surface">International Space Science Institute (ISSI)</h3><p class="font-label-sm text-label-sm text-outline uppercase tracking-widest mt-1">Bern, Switzerland (2022)</p></div><div class="space-y-2"><p class="font-body-md text-body-md text-on-surface-variant">Presenter in the meeting 'Towards a Unifying Model for Magnetic Depressions in Space Plasmas'</p><a class="inline-flex items-center gap-1 text-label-sm font-label-md text-primary hover:text-secondary transition-colors underline" href="https://teams.issibern.ch/magneticdepressions/" target="_blank">View Meeting Details <span class="material-symbols-outlined text-[16px]">open_in_new</span></a></div></div></div><div class="flex flex-col border border-surface-border bg-white hover:shadow-sm transition-all"><div class="aspect-video overflow-hidden bg-surface-container-low"><img alt="Universidad de Chile Talk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj2lAMulNwuZxxNfwe3lXgECNoWnpPpYKiqky7zsZqTyv834D53_pPbfpcKuR7yO9hib6ygO40Tu3DuxIXyniTmk9ix3xaLXw0RBVZz-VGEaaaQ7DO1850wBWMPhwNwv4hX63MXGysXKnNiGcEkjm2pds68MRILk6qI7Ck9gaCT4_rMvyrpV104FJFhEsgQeeOz-tgeIUywTynqvuzNvDp-kNJOknrbr_9wEmiPoWz5ZlAZoyd7_q58gMbyeOv_50PhwyY7yav_Ww" style="object-position: center 50%;"></div><div class="p-6 flex-1 flex flex-col"><div class="mb-4"><h3 class="font-headline-sm text-headline-sm text-on-surface">Universidad de Chile</h3><p class="font-label-sm text-label-sm text-outline uppercase tracking-widest mt-1">Santiago, Chile (2022)</p></div><p class="font-body-md text-body-md text-on-surface-variant"><strong class="">Invited talk</strong>: The European Space Agency and International Experiences. Aimed at undergraduate students at the University of Chile</p></div></div></div></section>
+<!-- Technical Matrix -->
+<section class="py-section-gap bg-surface-container-low border-y border-surface-border transition-all duration-1000 opacity-100 translate-y-0" id="technical">
+<div class="max-w-container-max mx-auto px-margin-x">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Technical Skills</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<div class="p-stack-md border border-surface-border bg-white">
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-primary mb-stack-md">Languages</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Spanish (Native), English (C1 level), French (B1 level), Chinese (Basic)</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Python, MATLAB, R, C++, C, Linux</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> SQL, LaTeX</li>
+</ul>
+</div>
+<div class="p-stack-md border border-surface-border bg-white">
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-primary mb-stack-md">Analysis Libraries</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Pandas / NumPy / SciPy</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Matplotlib / Machine Learning</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> MPI / OpenMP</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> SPICE Toolkit</li>
+</ul>
+</div>
+<div class="p-stack-md border border-surface-border bg-white">
+<h3 class="font-label-md text-label-md uppercase tracking-wider text-primary mb-stack-md">Engineering Stack</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> NASA HEC (Supercomputing)</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> AutoCAD / SolidWorks / Blender</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> ANSYS Mechanical</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Git / Google Colab</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Volunteering Section -->
+<section class="py-section-gap bg-background-alt border-y border-surface-border transition-all duration-1000 opacity-100 translate-y-0" id="honors">
+<div class="max-w-container-max mx-auto px-margin-x">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Honors &amp; Awards</h2>
+<div class="space-y-stack-md">
+<div class="flex gap-stack-md p-stack-md hover:bg-white transition-colors border-b border-surface-border/50">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-label-md text-label-md">Roberto Rocca Scholarship Recipient</h3>
+<span class="text-label-sm text-outline">Santiago, Chile</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">Tech-Int Company. Awarded to the top 5% of students in Mechanical Engineering; <br class="">secured $2,700 USD annual stipend for three consecutive years.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-white transition-colors border-b border-surface-border/50">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-label-md text-label-md">Early Career Scientist</h3>
+<span class="text-label-sm text-outline">Bern, Switzerland</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">International Space Science Institute (ISSI). Fully funded participation <br class="">as an Early Career Scientist at ISSI.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-white transition-colors border-b border-surface-border/50">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-label-md text-label-md">Best Physics Research Award</h3>
+<span class="text-label-sm text-outline">Santiago, Chile</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">Chilean Physics Society. Ranked 1st out of 200+ undergraduate and graduate researchers across Chile at the XXII Chilean Symposium of Physics.</p>
+</div>
+</div>
+<div class="flex gap-stack-md p-stack-md hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-label-md text-label-md">Best Mechanical Design Award</h3>
+<span class="text-label-sm text-outline">Beijing, China</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">Beihang University. Achieved top ranking at Beihang University's "Product Design <br class="">for Innovation" competition.</p>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-section-gap max-w-container-max mx-auto px-margin-x transition-all duration-1000 opacity-100 translate-y-0" id="volunteering">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Volunteering &amp; Mentorship</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg mb-stack-lg gap-gutter">
+<div class="border border-surface-border bg-white p-6"><span class="font-label-md text-label-md text-secondary block mb-1">Aug 2025 - Apr 2026</span><h3 class="font-label-md text-label-md text-on-surface mb-2">Research Mentor <span class="text-outline mx-2">|</span> Georgia Tech</h3><p class="font-body-md text-body-md text-on-surface-variant max-w-2xl max-w-xl leading-relaxed">Mentored undergraduate researcher on 3D visualization <br class="">of high-performance plasma simulations.</p></div>
+<div class="border border-surface-border bg-white p-6"><span class="font-label-md text-label-md text-secondary block mb-1">Mar 2020 - Dec 2020</span><h3 class="font-label-md text-label-md text-on-surface mb-2">Math and Physics Mentor <span class="text-outline mx-2">|</span> University of Chile</h3><p class="font-body-md text-body-md text-on-surface-variant max-w-2xl max-w-xl leading-relaxed">Taught math and physics to first-year engineering undergraduates.</p></div>
+<div class="border border-surface-border bg-white p-6"><span class="font-label-md text-label-md text-secondary block mb-1">Sep 2021</span><h3 class="font-label-md text-label-md text-on-surface mb-2">Science Communicator <span class="text-outline mx-2">|</span> Chilean Ministry of Sciences</h3><p class="font-body-md text-body-md text-on-surface-variant max-w-2xl max-w-xl leading-relaxed">Invited talk: Orbiting a comet. Aimed at students from disadvantaged schools. Introducing the European Space Agency.</p></div>
+<div class="border border-surface-border bg-white p-6"><span class="font-label-md text-label-md text-secondary block mb-1">Aug 2018</span><h3 class="font-label-md text-label-md text-on-surface mb-2">Teaching <span class="text-outline mx-2">|</span> José Carrasco Tapia Pre-College Program</h3><p class="font-body-md text-body-md text-on-surface-variant max-w-2xl max-w-xl leading-relaxed">Prepared students from disadvantaged schools for standardized college admission tests.</p></div>
+</div>
+</section>
+<!-- Honors & Awards -->
+<!-- Publications Section -->
+<section class="py-section-gap border-b border-surface-border transition-all duration-1000 opacity-100 translate-y-0" id="publications">
+<div class="max-w-container-max mx-auto px-margin-x">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg border-l-4 border-primary pl-4">Publications</h2>
+<div class="space-y-stack-lg">
+<div class="pl-4 border-l border-outline-variant">
+<p class="font-body-lg text-body-lg text-on-surface leading-snug mb-2">
+                            "Influence of Europa's Interaction with Jupiter's Magnetospheric Plasma on the Detectability of Induction Signals"
+                        </p>
+<p class="font-label-md text-label-md text-on-surface-variant italic">Tello Fallau et al. (2026). (submitted).</p>
+</div>
+<div class="pl-4 border-l border-outline-variant">
+<p class="font-body-lg text-body-lg text-on-surface leading-snug mb-2">
+                            "Revisiting Mirror Modes in the Plasma Environment of Comet 67P/Churyumov-Gerasimenko."
+                        </p>
+<p class="font-label-md text-label-md text-on-surface-variant italic">
+                            Tello Fallau et al. (2023). Annales Geophysicae, Vol. 41, issue 2, 569-587.
+                         <a class="underline hover:text-primary transition-colors" href="https://doi.org/10.5194/angeo-41-569-2023">doi.org/10.5194/angeo-41-569-2023</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-surface-border">
+<div class="w-full py-stack-lg px-margin-x flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-container-max mx-auto">
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© Ariel Tello Fallau. Research Software Engineer.</p>
+<div class="flex gap-stack-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all" href="https://www.linkedin.com/in/ariel-tello-fallau/">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all" href="https://github.com/ArielTelloFallau">GitHub</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all" href="mailto:atellofallau@gmail.com">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const overlay = document.getElementById('overlay');
+            drawer.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+        }
+
+        // Toggle function for custom expandable sections
+        function toggleExpand(button) {
+            const wrapper = button.nextElementSibling;
+            const label = button.querySelector('.toggle-text');
+            
+            button.classList.toggle('is-expanded-trigger');
+            wrapper.classList.toggle('is-expanded');
+            
+            if (wrapper.classList.contains('is-expanded')) {
+                label.textContent = 'See Less';
+            } else {
+                label.textContent = 'See More';
+            }
+        }
+
+        // Simple smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in effects
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+
+
+</body></html>
